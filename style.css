@@ -1,0 +1,23 @@
+*{ margin:0; padding:0; }
+html, body { height:100%; overflow:hidden; background:#e7eef7; font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; }
+.webgl { position:fixed; top:0; left:0; outline:none; }
+
+.panel {
+  position:fixed; right:0; top:0; width:320px; height:100%;
+  background:rgba(250,250,250,0.96); border-left:1px solid #e5e7eb;
+  padding:12px 14px; overflow:auto; z-index:15;
+}
+.panel h1 { font-size:16px; margin:0 0 8px; }
+.panel .sub { color:#6b7280; font-size:12px; margin-bottom:10px; }
+.panel label { display:block; font-weight:600; margin:10px 0 6px; }
+.panel .row { display:grid; grid-template-columns: 1fr 72px; gap:8px; align-items:center; }
+.panel input[type='range']{ width:100%; }
+.panel input[type='number']{ width:100%; padding:6px 8px; }
+.panel button { width:100%; padding:10px 12px; border:0; border-radius:10px; background:#111827; color:#fff; cursor:pointer; margin-top:12px; }
+.panel .muted { color:#6b7280; font-size:12px; }
+
+.hud {
+  position:fixed; left:10px; top:10px; z-index:20;
+  background:rgba(0,0,0,.55); color:#fff; font:12px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  padding:8px 10px; border-radius:8px; min-width:180px;
+}
